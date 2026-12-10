@@ -1,0 +1,3 @@
+BOT_TOKEN=your_telegram_bot_token
+TMDB_API_KEY=your_tmdb_api_key
+GOOGLE_BOOKS_API_KEY=your_google_books_api_key

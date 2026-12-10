@@ -1,0 +1,3 @@
+BOT_TOKEN=сюди_токен_від_BotFather
+TMDB_API_KEY=сюди_ключ_TMDb
+GOOGLE_BOOKS_API_KEY=сюди_ключ_Google_Books
